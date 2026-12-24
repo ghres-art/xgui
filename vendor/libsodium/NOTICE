@@ -1,0 +1,5 @@
+Bundled browser modules from libsodium-sumo@0.8.4 and
+libsodium-wrappers-sumo@0.8.4.
+
+Upstream: https://github.com/jedisct1/libsodium.js
+License: ISC (see LICENSE)
